@@ -1,0 +1,6 @@
+pokemon_cards.csv
+*.csv
+inventory.db
+__pycache__/
+*.sqlite
+.env
